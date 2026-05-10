@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+  <title id="title">Profile placeholder</title>
+  <desc id="desc">A simple geometric placeholder for a profile portrait.</desc>
+  <rect width="520" height="520" fill="#f4f1ec"/>
+  <circle cx="260" cy="205" r="86" fill="#1f6f68" opacity="0.9"/>
+  <path d="M118 456c21-90 74-136 142-136s121 46 142 136" fill="#b84632" opacity="0.9"/>
+  <path d="M64 64h392v392H64z" fill="none" stroke="#dedbd5" stroke-width="10"/>
+</svg>
