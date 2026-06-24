@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Personal academic CV website for Your Name."
+      content="Academic CV website for Kyungdon Lee, M.S. student in Artificial Intelligence Engineering at Sungkyunkwan University."
     >
-    <title>Your Name</title>
+    <title>Kyungdon Lee</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -15,152 +15,300 @@
       <nav class="nav" aria-label="Main navigation">
         <a class="nav-link active" href="#home">Home</a>
         <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#news">News</a>
-        <a class="nav-link" href="#publications">Publications</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#skills">Skills</a>
         <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#research">Research</a>
+        <a class="nav-link" href="#outputs">Outputs</a>
+        <a class="nav-link" href="#papers">Papers</a>
+        <a class="nav-link" href="#capstone">Capstone</a>
+        <a class="nav-link" href="#projects">Projects</a>
       </nav>
     </header>
 
     <main class="page" id="home">
       <section class="intro" aria-labelledby="intro-title">
         <div class="intro-copy">
-          <h1 id="intro-title">Your Name</h1>
-          <p class="subtitle">Graduate Student / Researcher / Engineer</p>
-          <p class="affiliation">Your University or Organization</p>
-          <p class="email">
-            Email:
-            <a href="mailto:your.email@example.com">your.email@example.com</a>
-          </p>
+          <p class="eyebrow">Academic CV</p>
+          <h1 id="intro-title">Kyungdon Lee</h1>
+          <p class="subtitle">M.S. Student in Artificial Intelligence Engineering</p>
+          <p class="affiliation">Sungkyunkwan University (SKKU)</p>
 
-          <ul class="social-links" aria-label="Profile links">
-            <li><a href="#" aria-label="Google Scholar profile">Scholar</a></li>
-            <li><a href="#" aria-label="GitHub profile">GitHub</a></li>
-            <li><a href="#" aria-label="LinkedIn profile">LinkedIn</a></li>
-            <li><a href="#" aria-label="CV PDF">CV</a></li>
+          <ul class="contact-list" aria-label="Contact information">
+            <li><a href="mailto:leekd97@skku.edu">leekd97@skku.edu</a></li>
+            <li><a href="https://github.com/leekd97">github.com/leekd97</a></li>
+            <li><a href="tel:+821029901325">+82 10-2990-1325</a></li>
+          </ul>
+
+          <ul class="action-links" aria-label="Profile links">
+            <li><a href="assets/cv_kyungdon_lee.pdf">Download CV PDF</a></li>
+            <li><a href="https://arxiv.org/pdf/2510.05291">Camellia PDF</a></li>
           </ul>
         </div>
 
-        <figure class="portrait">
-          <img
-            src="assets/profile-placeholder.svg"
-            alt="Portrait placeholder for Your Name"
-            width="260"
-            height="260"
-          >
-        </figure>
+        <aside class="summary-panel" aria-label="Current profile summary">
+          <dl>
+            <div>
+              <dt>Current Program</dt>
+              <dd>M.S. in Artificial Intelligence Engineering</dd>
+            </div>
+            <div>
+              <dt>Research Interests</dt>
+              <dd>Machine learning, deep learning, image processing, LLM evaluation, cultural alignment</dd>
+            </div>
+            <div>
+              <dt>Last Updated</dt>
+              <dd>June 2026</dd>
+            </div>
+          </dl>
+        </aside>
       </section>
 
       <section class="section" id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About Me</h2>
+        <h2 id="about-title">About</h2>
         <p>
-          I am a researcher interested in machine learning, human-centered AI,
-          and reliable data-driven systems. My work focuses on building methods
-          that are useful, understandable, and robust in real-world settings.
+          I am a master's student in Artificial Intelligence Engineering at
+          Sungkyunkwan University. My work and coursework span machine learning,
+          deep learning, image processing, web programming, and human-computer
+          interaction.
         </p>
         <p>
-          Replace this paragraph with a short personal introduction: current
-          role, advisor or team, research interests, and the kinds of problems
-          you enjoy working on.
+          I have industry and research experience in data analysis, software
+          engineering, image data processing, UI/UX review, and web scraping.
         </p>
       </section>
 
-      <section class="section" id="news" aria-labelledby="news-title">
-        <h2 id="news-title">News</h2>
-        <ol class="news-list">
-          <li>
-            <time datetime="2026-05">May 2026</time>
-            <span>Started building this personal CV website on GitHub Pages.</span>
-          </li>
-          <li>
-            <time datetime="2026-03">Mar 2026</time>
-            <span>Add a recent publication, award, talk, or project update here.</span>
-          </li>
-          <li>
-            <time datetime="2025-12">Dec 2025</time>
-            <span>Add another important milestone here.</span>
-          </li>
-        </ol>
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>Sungkyunkwan University (SKKU)</h3>
+            <span>Korea</span>
+          </div>
+          <p class="meta">M.S. in Artificial Intelligence Engineering</p>
+          <p class="meta">Sep. 2024 - Aug. 2026</p>
+          <p>GPA: 4.07/4.5</p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>Sungkyunkwan University (SKKU)</h3>
+            <span>Korea</span>
+          </div>
+          <p class="meta">B.S. in Software Engineering</p>
+          <p class="meta">Mar. 2017 - Aug. 2024</p>
+          <p>GPA: 3.35/4.5</p>
+        </article>
       </section>
 
-      <section class="section" id="publications" aria-labelledby="publications-title">
-        <h2 id="publications-title">Selected Publications</h2>
-        <div class="entry">
-          <h3>Paper Title Goes Here</h3>
-          <p class="meta">Your Name, Coauthor Name, Another Coauthor</p>
-          <p class="meta">Conference or Journal, 2026</p>
-          <p>
-            A one-sentence summary of the contribution can go here, followed by
-            links to the paper, code, or project page.
-          </p>
-          <p class="entry-links">
-            <a href="#">Paper</a>
-            <a href="#">Code</a>
-            <a href="#">Project</a>
-          </p>
-        </div>
-        <div class="entry">
-          <h3>Another Paper or Preprint</h3>
-          <p class="meta">Your Name, Collaborator Name</p>
-          <p class="meta">Preprint, 2025</p>
-          <p>
-            Keep publication entries compact so the page remains easy to scan.
-          </p>
-        </div>
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical Skills</h2>
+        <dl class="skill-list">
+          <div>
+            <dt>Programming</dt>
+            <dd>Python, C, C++, Java, JavaScript, HTML, CSS</dd>
+          </div>
+          <div>
+            <dt>Development Experience</dt>
+            <dd>Front-End, Machine Learning, Web Programming, Mobile App Programming</dd>
+          </div>
+          <div>
+            <dt>Drawing &amp; Typesetting</dt>
+            <dd>Figma, Balsamiq, Jupyter Notebook, LaTeX</dd>
+          </div>
+          <div>
+            <dt>ML/DL Frameworks</dt>
+            <dd>TensorFlow, PyTorch, YOLO, Transformers</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>Korean, English (TOEFL iBT 91, OPIc IH)</dd>
+          </div>
+        </dl>
       </section>
 
       <section class="section" id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title">Experience</h2>
-        <div class="entry">
-          <h3>Role, Lab or Company</h3>
-          <p class="meta">Location · 2024 - Present</p>
-          <p>
-            Describe the role in one or two clear sentences. Focus on the work,
-            methods, and outcomes that matter most.
+        <h2 id="experience-title">Work Experience</h2>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>Lab Intern</h3>
+            <span>Suwon</span>
+          </div>
+          <p class="meta">MIPL | Jan. 2024 - Feb. 2024</p>
+          <ul>
+            <li>Studied image processing methods for deep learning.</li>
+            <li>Performed image normalization and registration using ANTs and ITK-SNAP.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>Data Analyst Intern</h3>
+            <span>Seoul</span>
+          </div>
+          <p class="meta">Stratio, INC | Dec. 2022 - Feb. 2023</p>
+          <ul>
+            <li>Developed a web scraping tool.</li>
+            <li>Collected, categorized, and refined large image data.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>Software Engineering Intern</h3>
+            <span>Seoul</span>
+          </div>
+          <p class="meta">BooKook Securities | Jun. 2018 - Dec. 2018</p>
+          <ul>
+            <li>Developed an automated alarming application.</li>
+            <li>Developed an automatic discrepancy rate calculation program.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>Research Intern</h3>
+            <span>Seoul</span>
+          </div>
+          <p class="meta">Crinity | Jun. 2017 - Dec. 2017</p>
+          <ul>
+            <li>Conducted market research on existing social media applications.</li>
+            <li>Reviewed and analyzed the UI/UX of various social media platforms.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research Experience</h2>
+
+        <article class="entry">
+          <h3>A Smoking Behavior Recognition Model for Smoking-Free Zones Based on Deep Learning</h3>
+          <p class="meta">Senior Project</p>
+          <p class="entry-links">
+            <a href="https://drive.google.com/file/d/12XLLvweaYAVhQ_KMN3CRb0QZc2gGGETV/view">PDF</a>
           </p>
-        </div>
-        <div class="entry">
-          <h3>Previous Role or Education</h3>
-          <p class="meta">Institution · 2020 - 2024</p>
-          <p>
-            Add education, internships, research assistantships, or teaching
-            experience here.
+        </article>
+
+        <article class="entry">
+          <h3>Camellia: Benchmarking Cultural Biases in LLMs for Asian Languages</h3>
+          <p class="meta">arXiv preprint</p>
+          <p class="entry-links">
+            <a href="https://arxiv.org/pdf/2510.05291">PDF</a>
           </p>
+        </article>
+      </section>
+
+      <section class="section" id="outputs" aria-labelledby="outputs-title">
+        <h2 id="outputs-title">Research Outputs</h2>
+
+        <div class="output-grid">
+          <article class="entry output-card">
+            <p class="output-label">Patent</p>
+            <h3>언어 모델의 문화적 편향 완화를 위한 문맥 기반 정렬</h3>
+            <p class="meta">Patent application filed; result pending</p>
+          </article>
+
+          <article class="entry output-card">
+            <p class="output-label">SW Copyright</p>
+            <h3>언어 모델의 문화적 편향 완화를 위한 문맥 기반 정렬</h3>
+            <p class="meta">SW copyright application filed; result pending</p>
+          </article>
         </div>
       </section>
 
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
-        <div class="project-grid">
-          <article class="project">
-            <h3>Project Name</h3>
-            <p>
-              A short description of a research artifact, open-source project,
-              dataset, demo, or tool.
-            </p>
-            <a href="#">View project</a>
+      <section class="section" id="papers" aria-labelledby="papers-title">
+        <h2 id="papers-title">Research Papers</h2>
+
+        <div class="paper-columns">
+          <article>
+            <h3>Individual</h3>
+            <ul class="paper-list">
+              <li>
+                <strong>A Smoking Behavior Recognition Model for Smoking-Free Zones Based on Deep Learning</strong>
+                <span>Senior Project</span>
+              </li>
+            </ul>
           </article>
-          <article class="project">
-            <h3>Another Project</h3>
-            <p>
-              Keep each project brief and link out for details, especially on a
-              CV-style homepage.
-            </p>
-            <a href="#">View project</a>
+
+          <article>
+            <h3>Team</h3>
+            <ul class="paper-list">
+              <li>
+                <strong>Camellia: Benchmarking Cultural Biases in LLMs for Asian Languages</strong>
+                <span>arXiv preprint</span>
+              </li>
+            </ul>
           </article>
         </div>
+      </section>
+
+      <section class="section" id="capstone" aria-labelledby="capstone-title">
+        <h2 id="capstone-title">Capstone Design</h2>
+
+        <article class="entry highlight-entry">
+          <h3>언어 모델의 문화적 편향 완화를 위한 문맥 기반 정렬</h3>
+          <p class="meta">Capstone Design Project</p>
+          <ul>
+            <li>
+              언어 모델의 서구권 중심 편향을 완화하고, 각 문화권 및 언어에 적절하게 반응하도록
+              학습함으로써 문화적 정렬과 편향 완화를 수행.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Courses &amp; Projects</h2>
+
+        <article class="entry compact">
+          <h3>Introduction to Software Engineering</h3>
+          <p>Prototyped a pet-care service mobile application using Figma.</p>
+        </article>
+
+        <article class="entry compact">
+          <h3>Introduction to Human-Computer Interaction</h3>
+          <p>Implemented a low-fidelity prototype of a self-diagnosis application using Balsamiq.</p>
+        </article>
+
+        <article class="entry compact">
+          <h3>Machine Learning and Deep Learning</h3>
+          <p>Practiced machine learning and deep learning techniques including SVM, CNN, and KNN.</p>
+        </article>
+
+        <article class="entry compact">
+          <h3>Introduction to Artificial Intelligence</h3>
+          <p>Trained a CNN model to distinguish X-ray images of patients with diseased lungs.</p>
+        </article>
+
+        <article class="entry compact">
+          <h3>Web Programming Lab</h3>
+          <p>Built web services using HTML, CSS, and JavaScript.</p>
+        </article>
+
+        <article class="entry compact">
+          <h3>System Robustness Design Using Big Data and Artificial Intelligence</h3>
+          <p>Trained and validated machine learning models including SVM, KNN, ANN, and RNN.</p>
+        </article>
+
+        <ul class="program-list" aria-label="Additional programs">
+          <li>2022 Samsung SDS Winter Algorithm Bootcamp</li>
+          <li>2023 SNU Accelerator Programming Summer School</li>
+        </ul>
       </section>
 
       <section class="section" id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <p>
           The best way to reach me is by email at
-          <a href="mailto:your.email@example.com">your.email@example.com</a>.
+          <a href="mailto:leekd97@skku.edu">leekd97@skku.edu</a>.
         </p>
       </section>
     </main>
 
     <footer class="footer">
-      <p>Last updated May 2026.</p>
+      <p>Last updated June 2026.</p>
     </footer>
   </body>
 </html>

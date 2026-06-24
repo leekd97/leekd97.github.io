@@ -1,12 +1,15 @@
-# GitHub Pages CV
+# Kyungdon Lee CV
 
-This is a single-page personal CV website designed for GitHub Pages.
+This repository hosts a single-page academic CV website for GitHub Pages.
 
-## Edit
+## Local Files
 
-- Update `index.html` with your name, email, links, bio, news, publications, experience, and projects.
-- Replace `assets/profile-placeholder.svg` with your own profile image, or update the `src` in `index.html`.
+- `index.html`: main CV page
+- `styles.css`: page styling
+- `assets/cv_kyungdon_lee.pdf`: downloadable PDF CV
 
 ## Publish
 
-Create a repository named `your-github-username.github.io`, add these files to the repository root, and push to the `main` branch. GitHub Pages will serve the site at `https://your-github-username.github.io/`.
+Push the repository to the `main` branch. GitHub Pages serves the site at:
+
+https://leekd97.github.io/
